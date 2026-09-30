@@ -1,0 +1,106 @@
+# ==========================================
+# LaTeX Recommended Excludes
+# ==========================================
+# Core build artifacts & auxiliary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.glg
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.ist
+*.lof
+*.log
+*.lot
+*.maf
+*.mtc*
+*.nav
+*.out
+*.pdfsync
+*.snm
+*.synctex*
+*.toc
+*.vrb
+*.xml
+
+# TeX Engine specific outputs
+*.dvi
+*.xdv
+*-blx.bib
+*-converted-to.pdf
+
+# Directory build artifacts
+_minted-*/
+*.acn
+*.acr
+*.alg
+*.ent
+*~
+
+# Optional: Uncomment if you build PDFs via CI/CD and don't want PDFs tracked in Git
+# *.pdf
+
+
+# ==========================================
+# Obsidian Recommended Excludes
+# ==========================================
+# Exclude entire .obsidian folder EXCEPT critical community plugin configuration files
+.obsidian/*
+
+# Keep core workspace settings & enabled plugins
+!.obsidian/app.json
+!.obsidian/appearance.json
+!.obsidian/community-plugins.json
+!.obsidian/core-plugins.json
+!.obsidian/hotkeys.json
+
+# Keep plugin configs while ignoring local workspace caches
+!.obsidian/plugins/
+.obsidian/plugins/*/*
+!.obsidian/plugins/*/*.json
+!.obsidian/plugins/*/*.js
+!.obsidian/plugins/*/*.css
+
+# Local workspace state (window layout, opened tabs, search history)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/indexeddb/
+
+# Plugin-specific internal local caches
+.obsidian/plugins/**/data.json.bak
+.obsidian/plugins/**/cache/
+.obsidian/plugins/**/index/
+
+
+# ==========================================
+# OS & Environment Specific Excludes
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.lsfactorydefaults
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+
+# Common Editors & Tools
+.vscode/
+.idea/
+*.swp
+*.swo
