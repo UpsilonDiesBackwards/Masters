@@ -29,30 +29,30 @@
 My intent of this project is to create a proof of concept for an advanced NPC perceptive system capable of exhibiting \textit{predictive} behaviour, instead of being purely \textit{reactive}.
 The objective is to develop a system that builds off from traditional line-of-sight checks to behaviour that is analytical of continuous changes in the game environment and using that data to foresee possible future events.
 
-The goal is to design an AI that processes `context' by modeling different states of data, such as the trajectory and direction of dynamic moving objects such as the player or rolling projectiles over time.
-This would allow the NPC's decision-making progress to be more informed and proactive, allowing it to anticipate threats or strategic opportunities before they can `physically' appear in the game world.
+The goal is to design an AI that processes `context' by modelling different states of data, such as the trajectory and direction of dynamic moving objects such as the player or rolling projectiles over time.
+This would allow the NPC's decision-making process to be more informed and proactive, allowing it to anticipate threats or strategic opportunities before they can `physically' appear in the game world.
 
 \subsection{Scope and Methodology}
 
-To achieve this level of complexity, the project shhould implement a three-stage pipeline: Perception $\rightarrow$ Prediction $\rightarrow$ Action
+To achieve this level of complexity, the project should implement a three-stage pipeline: Perception $\rightarrow$ Prediction $\rightarrow$ Action.
 
 \subsubsection{Perception}
 
-The `eyes' of the AI will be a virtual camera feed (framebuffer). This data is fed to the system's computer vision component that performs \textbf{Multi-Object Tracking}.
-It is important to use this type of tracking over traditional single-object tracking because the system will require each detected entity retains a persistent ID across frames.
+The `eyes' of the AI will be a virtual camera feed (framebuffer). The data from the framebuffer would then be fed to the system's computer vision engine that performs \textbf{Multi-Object Tracking}.
+It is important to use this type of tracking over traditional single-object tracking because the system will require that each detected entity retains a persistent ID across frames.
 This is imperative for accurate data.
 
 \subsubsection{Memory and Prediction}
 
-This system is intended to be the core `innovation' of the project.
-Instead of reacting to the current frame, the system's memory buffer stores historical data for each tracked object. An algorithm will be applied to this data which will be used to
-determine a predicted `future' of the game state. For example, by observing a rolling ball over 30 frames, the system can determine its average velocity and its direction, allowing the AI to
+This system is intended to be the primary `innovation' of the project.
+Instead of reacting to the current frame, the system's \textit{memory buffer} stores historical data for each tracked object. An algorithm will be applied to this data which will be used to
+determine an idea of the `future' of the game state. For example, by observing a rolling ball over 30 frames, the system can determine its average velocity and its direction, allowing the AI to
 determine a possible location of where the ball was thrown from.
 
 \subsubsection{Behaviour and Actions}
 
-The NPC's state machine will be informed by these decisions, so that instead of performing binary logic checks (e.g., `Is Object A visible?`), it can create complex conditional checks 
-(e.g., `IF the predicted collision time with a threat is less than \textit{T} seconds, AND adaquate cover can be found within that time frame, THEN execute evasive maneuver')
+The NPC's state machine will be informed by the decisions made from this data. Instead of performing binary logic checks (e.g., `Is Object A visible?{}`), it can create complex conditional checks 
+(e.g., `IF the predicted collision time with a threat is less than \textit{T} seconds, AND adequate cover can be found within that time frame, THEN execute evasive maneuver')
 
 \subsection{Feasibility}
 
@@ -60,19 +60,20 @@ To ensure that this project remains manageable in both time and scope, I have de
 
 \begin{enumerate}
     \item \textbf{Single Object Trajectory}: Limiting the prediction algorithm to process one moving object at a time (e.g., A grenade)
-    \item \textbf{Limited Context}: The initial set of possible `context' that the enemy can process will be limited.
+    \item \textbf{Limited Context}: The initial set of possible `context' that the engine can process will be limited.
     \item \textbf{Benchmark}: It would be beneficial to hold a benchmark session to determine how performant the system are, if they have real-world applications in video games, and how many predictive-behaviour engines can feasibly operate at the same time.
-    \item \textbf{Project Outcome}: I would consider this project to be a success if the aforementioned scope was implemented and working in a final build.
+    \item \textbf{Project Outcome}: I would consider this project to be a success if the aforementioned scope was implemented and working in a final build, and not necessarily if it's feasible.
 \end{enumerate}
 
 \subsection{Motivation and Career Development}
 
-This project to me is valuable in both personal and professional aspects. I aspire for my career to be in Games Production, a role that requires a bredth of knowledge in
+This project to me is valuable in both personal and professional aspects.\\
+I aspire for my career to be in Games Production, a role that requires a breadth of knowledge in
 programming, art, design, and other important disciplines. Through the development of this project, it will allow me to build on my foundational understandings of game development, programming, and computer science.
-This would allow me to not only become a better producer, but give me an additional possible `entry' into the industry, as graduate production roles are quite rare. Having an additional skill that is adequate enough to help me
+This would allow me to not only become a better technical producer, but give me an additional possible `entry' into the industry, as graduate production roles are quite rare. Having an additional skill that is adequate enough to help me
 `get my foot in the door' would serve as a great beginning to my career.
 
 Furthermore, I also wish to use this project as an exercise in self-autonomy. At initial rise of artificial intelligence, I quickly became profusely reliant on it, substituting my own 
-problem-solving skills for the reasoning of the AI. Since this, I feel that I have became less confident in my own skills, and struggle to program at the same level as I used to before the advent of AI.
+problem-solving skills for the reasoning of the AI\@. Since this, I feel that I have became less confident in my own skills, and struggle to program at the same level as I used to before the advent of AI.
 
 \end{document}
