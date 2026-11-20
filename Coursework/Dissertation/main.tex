@@ -1,0 +1,67 @@
+\documentclass[msc]{abdnthesis}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{ltablex}
+\keepXColumns
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{csquotes}
+\usepackage{caption}
+\usepackage{tabularx}
+\usepackage{nameref}
+\usepackage[newfloat]{minted}
+\usepackage{subfigure}
+\usepackage{pdfpages}
+
+\usepackage[linktocpage=true,hidelinks,pdfusetitle]{hyperref}
+
+\usepackage[parfill]{parskip}
+
+\usepackage[table]{xcolor}
+\usepackage{adjustbox}
+
+\captionsetup[figure]{labelsep=newline,labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
+\captionsetup[table]{labelsep=newline,labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
+\captionsetup[listing]{position=above,labelsep=newline,labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
+
+\usepackage[style=apa, backend=biber]{biblatex}
+\DefineBibliographyStrings{english}{%
+  bibliography = {References},
+}
+
+\addbibresource{references.bib}
+
+\def\subsectionautorefname{Section}
+\def\subsubsectionautorefname{Section}
+\def\sectionautorefname{Section}
+\def\chapterautorefname{Chapter}
+
+\title{Title}
+\author{Tayler Parsons}
+\upnumber{UP2212801}
+\course{MSc Creative Technologies}
+\supervisor{Jahangir Uddin}
+
+\projecttype{test}
+\school{YOUR MOTHER}
+
+% Frontmatter
+
+\begin{document}
+\frontmatter
+\maketitle
+\input{frontmatter/abstract.tex}
+
+\tableofcontents
+
+\mainmatter
+\input{sections/statement-of-intent.tex}
+\input{sections/introduction.tex}
+\input{sections/literature-review.tex}
+
+\appendix
+
+\phantomsection
+\addcontentsline{toc}{chapter}{References}
+
+\end{document}
