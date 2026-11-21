@@ -396,17 +396,16 @@
     \vspace*{4em}%
     \begin{center}%
         \includegraphics[width=8cm]{figures/UoP_Master_Logo_Linear_PMS.eps}\\
-        {\huge \bfseries \@title}\\[5em]%
-        {\Large \itshape \@author}\\[2em]%
-        {\Large \itshape \@upnumber}\\[2em]%
-        {\Large \itshape \textbf{Course:} \@course}\\[2em]%
+        {\huge \bfseries \@title}\\[4em]%
+        {\Large \itshape \@author}\\[1em]%
+        {\Large \itshape \@upnumber}\\[1em]%
+        {\Large \itshape \textbf{Course:} \@course}\\[1em]%
         {\Large \itshape \textbf{Supervisor:} \@supervisor}\\[2em]%
         \@ifauthorvariable{qualifications}
             {\small \upshape \ting@qualifications}
             {}
     \end{center}%
     \fi%
-    \vfill%
     \begin{center}%
     A dissertation submitted in partial fulfilment \\
     of the requirements for the degree of \\
@@ -415,7 +414,7 @@
     \textbf{University of Portsmouth}.\\[2em]
     %\includegraphics[width=8cm]{figures/UoP_Master_Logo_Linear_PMS.eps}
     \end{center}%
-    \vspace{2em}%
+    \vspace{1em}%
     \begin{center}%
     \@school \\
     \@projecttype \\

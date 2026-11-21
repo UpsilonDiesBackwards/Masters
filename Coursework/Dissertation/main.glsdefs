@@ -1,0 +1,112 @@
+\glsdefs@newdocentry{npc}%
+{%
+name={\acronymfont {\glsentryshort {npc}}},%
+sort={NPC},%
+type={acronym},%
+first={NPC},%
+firstplural={NPCs},%
+text={NPC},%
+plural={NPCs},%
+description={Non-Player Character},%
+descriptionplural={Non-Player Character},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Non-Player Character},%
+longplural={Non-Player Characters},%
+short={NPC},%
+shortplural={NPCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{fsm}%
+{%
+name={\acronymfont {\glsentryshort {fsm}}},%
+sort={FSM},%
+type={acronym},%
+first={FSM},%
+firstplural={FSMs},%
+text={FSM},%
+plural={FSMs},%
+description={Finite State Machine},%
+descriptionplural={Finite State Machine},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Finite State Machine},%
+longplural={Finite State Machines},%
+short={FSM},%
+shortplural={FSMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mot}%
+{%
+name={\acronymfont {\glsentryshort {mot}}},%
+sort={MOT},%
+type={acronym},%
+first={MOT},%
+firstplural={MOTs},%
+text={MOT},%
+plural={MOTs},%
+description={Multi-Object Tracking},%
+descriptionplural={Multi-Object Tracking},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Multi-Object Tracking},%
+longplural={Multi-Object Trackings},%
+short={MOT},%
+shortplural={MOTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{cv}%
+{%
+name={\acronymfont {\glsentryshort {cv}}},%
+sort={CV},%
+type={acronym},%
+first={CV},%
+firstplural={CVs},%
+text={CV},%
+plural={CVs},%
+description={Computer Vision},%
+descriptionplural={Computer Vision},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Computer Vision},%
+longplural={Computer Visions},%
+short={CV},%
+shortplural={CVs},%
+counter={page},%
+parent={},%
+%
+}%
+

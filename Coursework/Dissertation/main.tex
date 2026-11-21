@@ -20,6 +20,10 @@
 \usepackage[table]{xcolor}
 \usepackage{adjustbox}
 
+\usepackage[acronym, toc, nonumberlist]{glossaries}
+\makeglossaries
+\loadglsentries{frontmatter/glossary}
+
 \captionsetup[figure]{labelsep=newline,labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
 \captionsetup[table]{labelsep=newline,labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
 \captionsetup[listing]{position=above,labelsep=newline,labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
@@ -36,32 +40,50 @@
 \def\sectionautorefname{Section}
 \def\chapterautorefname{Chapter}
 
-\title{Title}
+\title{Real-Time Predictive Perception Systems for NPCs in Video Games using Computer Vision and Machine Learning Algorithms}
 \author{Tayler Parsons}
 \upnumber{UP2212801}
 \course{MSc Creative Technologies}
 \supervisor{Jahangir Uddin}
 
-\projecttype{test}
-\school{YOUR MOTHER}
+\projecttype{Applied Project}
+\school{School of Film, Media, and Creative Technologies}
 
-% Frontmatter
+%TC:ignore
 
 \begin{document}
+
+% Frontmatter
 \frontmatter
 \maketitle
 \input{frontmatter/abstract.tex}
+\input{frontmatter/acknowledgements.tex}
 
 \tableofcontents
+\listoffigures
+\listoftables
+\listoflistings
 
+\glsaddall
+\printglossary[type=\acronymtype, title={List of Abbreviations}]
+
+%TC:endignore
+
+% Mainmatter
 \mainmatter
-\input{sections/statement-of-intent.tex}
-\input{sections/introduction.tex}
-\input{sections/literature-review.tex}
+\input{mainmatter/statement-of-intent.tex}
+\input{mainmatter/introduction.tex}
+\input{mainmatter/literature-review.tex}
+
+%TC:ignore
 
 \appendix
+\input{mainmatter/appendix-a.tex}
 
-\phantomsection
-\addcontentsline{toc}{chapter}{References}
+% Backmatter
+\backmatter
+\printbibliography[heading=bibintoc, title={References}]
+
+%TC:endignore
 
 \end{document}
